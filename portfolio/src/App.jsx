@@ -1,6 +1,6 @@
 
-import Navbar from "./components/NavBar";
-import Profile from "./components/profile";
+import Navbar from "./components/Navbar";
+import Profile from "./components/Profile";
 import Projects from "./components/Projects";
 import EngineeringHighlights from "./components/EngineeringHighlights";
 import Skills from "./components/Skills";
